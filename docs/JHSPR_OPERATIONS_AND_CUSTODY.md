@@ -65,7 +65,7 @@ python3 -B "$JHSPR_CUSTODY_MANAGER" run 08z inspect
 | --- | --- | --- |
 | **Public Laboratory GitHub**: `DrMarchand/drmarchandslaboratory.com/JHSPR/` | Canonical **proposed** public architecture documentation and rights records | Versioned documents; not proof of a running public JHSPR runtime |
 | **Private Laboratory development workspace** | Original experimental JHSPR/DOLSA source and controlled development | Owner-authorized Laboratory authorship |
-| **Managed Laboratory Documents workspace** | Verified validation utilities and private operating instructions | Permanent home after successful checksum-verified transfer |
+| **Managed Laboratory Documents workspace** | Ten pinned validation utilities and private operating instructions, verified by owner-provided local output | Reported permanent home after checksum-verified transfer; verification is workstation-specific |
 | **Downloads** | Newly acquired files awaiting review | Temporary intake; clear only verified, safely migrated copies |
 | **Private evidence/receipts storage** | Test logs, evidence manifests and signed approvals | Preserve originals and audit integrity separately from tools |
 | **Private signing-key storage** | Signing keys and trust material | Never include keys or credentials in GitHub or mirrored tool bundles |
@@ -83,7 +83,7 @@ Keep private usernames, absolute device paths, personal identifiers, infrastruct
 6. Use the Documents custody manager for supported verification/inspection commands. It may temporarily stage byte-identical copies for legacy absolute-path dependencies and clean up only the copies it staged.
 7. Keep signed receipts, original repositories, private keys and evidence in their independent custody locations.
 
-**Migration status:** This document does **not** assert that the local transfer has completed; completion requires a successful local `verify` and removal disposition. A refused or incomplete confirmation is a **HOLD**, not a migration success.
+**Migration validation (2026-12-05; owner-supplied MacBook terminal output):** The private Documents custody utility reported `DOCUMENTS_CUSTODY=10/10`, `REMOVED_VERIFIED_DOWNLOADS_FILES=10`, `VERIFIED_DOWNLOADS_FILES_REMAINING=0`, and `JHSPR_DOCUMENTS=MIGRATED_DOWNLOADS_CLEAR`. A subsequent read-only `run 08z inspect` reported exit status 0 and `STAGED_COPIES_REMOVED_AFTER_RUN=10/10`. These are **observed local-tool results**, not an independent remote audit or public runtime acceptance. **Five unclassified older files** remained in Downloads and were preserved for separate review. This report applies only to the ten pinned utilities and the reported workstation; do not infer that all Downloads or other workstations are clear.
 
 ## Institutional and runtime authority
 
